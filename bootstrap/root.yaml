@@ -23,9 +23,5 @@ spec:
     path: projects
     repoURL: https://github.com/blooper05/argocd-autopilot-template.git
   syncPolicy:
-    automated:
-      allowEmpty: true
-      prune: true
-      selfHeal: true
     syncOptions:
       - allowEmpty=true
