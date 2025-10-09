@@ -40,7 +40,3 @@ spec:
       source:
         path: bootstrap/cluster-resources/{{name}}
         repoURL: https://github.com/blooper05/argocd-autopilot-template.git
-      syncPolicy:
-        automated:
-          allowEmpty: true
-          selfHeal: true
